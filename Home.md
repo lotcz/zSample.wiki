@@ -1,9 +1,23 @@
 ## Install
 
+### Download
+
     cd /var/www
     git clone --depth 1 -b v2 --single-branch https://github.com/lotcz/zSample.git zSample
     cd zSample
     make install
+
+### Configure
+
+Edit `app/config/mysql.php` and set up db connection.
+
+    nano app/config/mysql.php
+
+### Initialize
+
+Run init script to initialize database:
+
+    make init
 
 ## Update
 
