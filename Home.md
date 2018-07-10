@@ -13,6 +13,8 @@ Edit `app/config/mysql.php` and set up db connection.
 
     nano app/config/mysql.php
 
+You must have working database connection before next step.
+
 ### Initialize
 
 Run init script to initialize database:
