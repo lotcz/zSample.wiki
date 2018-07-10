@@ -19,7 +19,7 @@ You must have working database connection before next step.
 
 Run init script to initialize database:
 
-    make init
+    make init root_name=root root_pass=password
 
 ## Update
 
