@@ -1,3 +1,7 @@
+## Prerequisites
+
+See [zEngine wiki](https://github.com/lotcz/zEngine/wiki) for prerequisites.
+
 ## Install
 
 ### Download
