@@ -2,12 +2,23 @@
 
 ### Download
 
+First step is to fetch latest app source codes directly from GitHub:
+
     cd /var/www
     git clone --depth 1 -b v2 --single-branch https://github.com/lotcz/zSample.git zSample
+
+### Install zEngine
+
+Now we have the app, it can download zEngine automatically:
+
     cd zSample
     make install
 
+This also prepared all config files.
+
 ### Configure
+
+Now we need to configure our application.
 
 Edit `app/config/mysql.php` and set up db connection.
 
