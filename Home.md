@@ -24,7 +24,7 @@ Edit `app/config/mysql.php` and set up db connection.
 
     nano app/config/mysql.php
 
-You must have working database connection before next step.
+You must have working database connection before next step. Make sure that catalog is created and accessible by user that you put into config file.
 
 ### Initialize
 
