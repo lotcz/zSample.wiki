@@ -2,7 +2,7 @@
 
 See [zEngine wiki](https://github.com/lotcz/zEngine/wiki) for prerequisites.
 
-## Install
+## Installation
 
 ### Download
 
@@ -16,9 +16,9 @@ First step is to fetch latest app source codes directly from GitHub:
 Now we have the app, it can download zEngine automatically:
 
     cd zSample
-    make install
+    make install_files
 
-This also prepared all config files.
+This also prepared all config files and put zSample.conf into apache's sites and enabled it.
 
 ### Configure
 
@@ -26,7 +26,7 @@ Now we need to configure our application.
 
 Edit `app/config/mysql.php` and set up db connection.
 
-    nano app/config/mysql.php
+    nano app/config/db.php
 
 You must have working database connection before next step. Make sure that catalog is created and accessible by user that you put into config file.
 
@@ -34,7 +34,9 @@ You must have working database connection before next step. Make sure that catal
 
 Run init script to initialize database:
 
-    make init root_name=root root_pass=password
+    make install_db root_name=root root_pass=password
+
+If you don't provide root login and password, credentials from app/config/db.php will be used.
 
 ## Update
 
