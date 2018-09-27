@@ -38,6 +38,10 @@ Run init script to initialize database:
 
 If you don't provide root login and password, credentials from app/config/db.php will be used.
 
+Last, you will probably want to create some intial user so you can log into the application:
+
+    make adduser admin_name="Karel Zavadil" admin_login=karel admin_email=admin@test.com admin_password=password
+
 ## Update
 
 Update within same major version:
