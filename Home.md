@@ -36,7 +36,7 @@ Run init script to initialize database:
 
     make install_db root_name=root root_pass=password
 
-If you don't provide root login and password, credentials from app/config/db.php will be used.
+If you don't provide root login and password, credentials from `app/config/db.php` will be used.
 
 Last, you will probably want to create some intial admin user so you can log into the application:
 
