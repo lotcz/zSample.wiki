@@ -34,9 +34,9 @@ You must have working database connection before next step. Make sure that catal
 
 Run init script to initialize database:
 
-    make install_db root_name=root root_pass=password
+    make install_db root_name=root root_pass=password db_name=database
 
-If you don't provide root login and password, credentials from `app/config/db.php` will be used.
+All parameters are optional. If you don't provide root login and password, credentials from `app/config/db.php` will be used.
 
 Last, you will probably want to create some intial admin user so you can log into the application:
 
