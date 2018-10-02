@@ -24,7 +24,11 @@ This also prepared all config files and put zSample.conf into apache's sites and
 
 Now we need to configure our application.
 
-Edit `app/config/mysql.php` and set up db connection.
+Edit `/etc/apache2/sites-available/zSample.conf` to configure apache website.
+
+    nano /etc/apache2/sites-available/zSample.conf
+
+Edit `app/config/db.php` to set up db connection.
 
     nano app/config/db.php
 
