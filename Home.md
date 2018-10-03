@@ -34,6 +34,13 @@ Edit `app/config/db.php` to set up db connection.
 
 You must have working database connection before next step. Make sure that catalog is created and accessible by user that you put into config file.
 
+You will still want to make few changes in configuration:
+
+- edit `app/config/core.php` to change base site URL and make sure debug mode is off
+- edit `app/config/emails.php` to set up actual email your site will use when sending emails
+- edit `app/config/errorlog.php` to set up real path for error log file
+- edit `app/config/jobs.php` to set up secure security token
+
 ### Initialize
 
 Run init script to initialize database:
@@ -45,6 +52,8 @@ All parameters are optional. If you don't provide root login and password, crede
 Last, you will probably want to create some intial admin user so you can log into the application:
 
     make adduser admin_name="Karel Zavadil" admin_login=karel admin_email=admin@test.com admin_password=password
+
+Now you have working application.
 
 ## Update
 
